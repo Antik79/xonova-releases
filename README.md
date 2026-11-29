@@ -10,28 +10,28 @@
 
 XONOVA is a free polyphonic wavetable synthesizer (VST3, CLAP, LV2, Audio Unit and standalone) by
 **Monkey Business Soundsystem**: three wavetable oscillators with dual warp stages, two
-filters, a modulation oscillator, an FX rack, drag-and-drop modulation, and 200 presets made for
-jungle, drum & bass, dub and ragga.
+filters, a modulation oscillator, an FX rack, drag-and-drop modulation, Sample to Preset, preset sharing,
+seven themes and 254 presets made for jungle, drum & bass, dub and ragga.
 
 ## Download
 
-Get the latest version from the **[Releases page](https://github.com/Antik79/xonova-releases/releases)**:
+Get the latest version from the **[Releases page](https://github.com/Antik79/xonova-releases/releases)**
+and run the installer for your system:
 
-| System | File |
-|---|---|
-| Linux (64-bit) | `XONOVA-<version>-linux-x86_64.tar.gz` |
-| Windows (64-bit) | `XONOVA-<version>-windows-x64.zip` |
-| macOS (Apple Silicon, macOS 11+) | `XONOVA-<version>-macos-arm64.zip` |
+| System | Installer | Or, to install by hand |
+|---|---|---|
+| Windows (64-bit) | `XONOVA-<version>-windows-x64-setup.exe` | `XONOVA-<version>-windows-x64.zip` |
+| macOS (Apple Silicon, macOS 11+) | `XONOVA-<version>-macos-arm64.pkg` | `XONOVA-<version>-macos-arm64.zip` |
+| Linux (64-bit) | `XONOVA-<version>-linux-x86_64-setup.run` | `XONOVA-<version>-linux-x86_64.tar.gz` |
 
-On macOS, install with the included `install.sh` (in Terminal: `bash install.sh`). XONOVA isn't signed by
-Apple yet, and the installer lifts macOS's block on downloaded plugins for XONOVA's own files. There is
-no build for Intel Macs.
+To update, run the newer installer; your presets and settings stay. XONOVA isn't signed yet, so Windows and
+macOS ask you to confirm the first time (the documentation shows how). There is no build for Intel Macs.
 
 Installation, the full manual and troubleshooting are in the
 **[XONOVA documentation](https://antik79.github.io/xonova-docs/)**.
 
 XONOVA is free to use but not open source. Once installed, it checks this repository once a day
-and tells you when a new version is out.
+and tells you when a new version is out; a click on the notice downloads the installer.
 
 ## Support Monkey Business Soundsystem
 
