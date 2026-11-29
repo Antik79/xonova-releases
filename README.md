@@ -15,6 +15,8 @@ seven themes and 254 presets made for jungle, drum & bass, dub and ragga.
 
 ## Download
 
+**Latest release:** [XONOVA 0.4.1-beta](https://github.com/Antik79/xonova-releases/releases/tag/v0.4.1-beta) (2026-11-29)
+
 Get the latest version from the **[Releases page](https://github.com/Antik79/xonova-releases/releases)**
 and run the installer for your system:
 
@@ -25,7 +27,8 @@ and run the installer for your system:
 | Linux (64-bit) | `XONOVA-<version>-linux-x86_64-setup.run` | `XONOVA-<version>-linux-x86_64.tar.gz` |
 
 To update, run the newer installer; your presets and settings stay. XONOVA isn't signed yet, so Windows and
-macOS ask you to confirm the first time (the documentation shows how). There is no build for Intel Macs.
+macOS ask you to confirm the first time (the documentation shows how). Some releases also have an
+Intel Mac build (`XONOVA-<version>-macos-x86_64.pkg`); look for it on the release page.
 
 Installation, the full manual and troubleshooting are in the
 **[XONOVA documentation](https://antik79.github.io/xonova-docs/)**.
